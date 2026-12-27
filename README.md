@@ -2,15 +2,21 @@
 
 首次安装请把完整 ZIP 解压到本机可写的短路径，如 `D:\Sidux`，双击 `Sidux.exe`。需要 Windows 11 x64、.NET Framework 4.8 和 Windows PowerShell 5.1。启动后在设置中单独添加并选择 API 连接。可从系统托盘恢复窗口、打开数据目录、调整桌面设置或退出。
 
-## 0.3.9-dev.3 开发版
+## 0.3.12-dev.2 开发版
 
-**从 0.3.8 正式版升级到这个开发版**
+[下载 Windows x64 完整 ZIP](https://github.com/ERROR403XD/sidux-win-releases/releases/download/v0.3.12-dev.2-win.0.2.5/Sidux-Win-0.2.5-0.3.12-dev.2-e777f2e91149-eec5d490b639ce2d-x64.zip)
 
-正式版会跳过开发版。若要在原目录使用本版，请先备份 `data`，从托盘退出 Sidux，关闭便携 CLI 和 Node.js 终端。
+**已有开发版**
 
-1. 将[核心 ZIP](https://github.com/ERROR403XD/sidux-win-releases/releases/download/v0.3.9-dev.3-win.0.2.5/Sidux-core-0.3.9-dev.3-761781e1c473-8cf2c9affc465454-win-x64.zip) 和[同名校验文件](https://github.com/ERROR403XD/sidux-win-releases/releases/download/v0.3.9-dev.3-win.0.2.5/Sidux-core-0.3.9-dev.3-761781e1c473-8cf2c9affc465454-win-x64.zip.sha256) 下载到同一目录。
+从托盘退出 Sidux，关闭使用便携 CLI 或 Node.js 的终端，双击安装目录里的 `update.exe`。从 0.3.9-dev.3 标准便携版升级只需下载约 10.7 MiB 的核心包。也可在托盘菜单中检查核心更新。使用 0.2.5 以前的更新器时，先用[统一更新器](https://github.com/ERROR403XD/sidux-win-releases/releases/download/v0.3.12-dev.2-win.0.2.5/update.exe)替换原文件。
+
+**从 0.3 正式版切换到开发版**
+
+正式版会跳过开发版。若要切换，请先备份 `data`，从托盘退出 Sidux，关闭便携 CLI 和 Node.js 终端。
+
+1. 将[核心 ZIP](https://github.com/ERROR403XD/sidux-win-releases/releases/download/v0.3.12-dev.2-win.0.2.5/Sidux-core-0.3.12-dev.2-e777f2e91149-2e5583dd1224a20e-win-x64.zip) 和[同名校验文件](https://github.com/ERROR403XD/sidux-win-releases/releases/download/v0.3.12-dev.2-win.0.2.5/Sidux-core-0.3.12-dev.2-e777f2e91149-2e5583dd1224a20e-win-x64.zip.sha256) 下载到同一目录。
 2. 将核心 ZIP 拖到原安装目录里的 `Update-Sidux.cmd`，等待安装完成。
-3. 用[新版 update.exe](https://github.com/ERROR403XD/sidux-win-releases/releases/download/v0.3.9-dev.3-win.0.2.5/update.exe) 替换原来的更新器，双击运行，补齐桌面壳、工具包等组件。完成后打开 `Sidux.exe`。
+3. 运行[统一更新器](https://github.com/ERROR403XD/sidux-win-releases/releases/download/v0.3.12-dev.2-win.0.2.5/update.exe) 补齐所需组件，完成后打开 `Sidux.exe`。
 
 ## Windows 通知
 
